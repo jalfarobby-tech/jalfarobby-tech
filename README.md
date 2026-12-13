@@ -1,4 +1,8 @@
-## Joanda Alfarobby
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Joanda Alfarobby" src="assets/header-light.svg" width="100%">
+</picture>
 
 Mahasiswa Teknik Informatika Universitas Sriwijaya. Di luar kuliah saya membangun website dan tools untuk bisnis kecil, yang benar-benar dipakai sehari-hari, bukan sekadar proyek latihan.
 
