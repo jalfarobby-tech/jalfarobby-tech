@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 150" width="880" height="150" role="img" aria-label="Joanda Alfarobby">
+  <style>
+    .name {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 42px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      fill: #f0f6fc;
+      opacity: 0;
+      animation: rise 0.9s ease-out 0.1s forwards;
+    }
+    .sub {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      fill: #9198a1;
+      opacity: 0;
+      animation: rise 0.9s ease-out 0.55s forwards;
+    }
+    .line {
+      fill: #d96a77;
+      transform-box: view-box;
+      transform-origin: 440px 84px;
+      transform: scaleX(0);
+      animation: draw 1s cubic-bezier(0.65, 0, 0.35, 1) 0.35s forwards;
+    }
+    .dot {
+      fill: #d96a77;
+      opacity: 0;
+      animation: fadein 0.6s ease-out 1.3s forwards, pulse 2.6s ease-in-out 1.9s infinite;
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes draw {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+    @keyframes fadein {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+  </style>
+  <text class="name" x="440" y="62" text-anchor="middle">Joanda Alfarobby</text>
+  <rect class="line" x="380" y="82" width="120" height="3" rx="1.5"/>
+  <circle class="dot" cx="440" cy="83.5" r="3.5"/>
+  <text class="sub" x="440" y="118" text-anchor="middle">Mahasiswa Teknik Informatika · Universitas Sriwijaya</text>
+</svg>
