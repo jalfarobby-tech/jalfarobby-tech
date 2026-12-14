@@ -1,9 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Animasi gelombang" src="assets/banner-light.svg" width="100%">
-</picture>
-
 Saya Joanda Alfarobby, mahasiswa Teknik Informatika Universitas Sriwijaya yang juga bekerja sebagai software developer. Fokus saya website perusahaan, aplikasi web, dashboard, dan otomasi untuk bisnis kecil dan menengah.
 
 Proyek yang sedang jalan:
